@@ -9,3 +9,6 @@ In this concept, a universal application for the phone will be created for all p
 * **Remote control** The user input will be stopped and a third party can control the drone when the drone is entering a no-fly zone.
 * **Database** In here all of the information will be stored, for example, the remote-id and the locations the drone has flown too.
 * **Frontend** This will be shown in real-time where every drone is flying and by whom.
+
+
+If there may be no internet connection the user is not allowed to fly the drone as there is no way of showing where the drone is for nearby aircraft's.
