@@ -12,3 +12,7 @@ In this concept, a universal application for the phone will be created for all p
 
 
 If there no internet connection the user is not allowed to fly the drone as there is no way of showing where the drone is for nearby aircraft's.
+
+It's not possible to execute this concept due to the issues:
+- iOS does not allow taking over USB devices
+- Android does only allow one app to connect with a USB device. This means there is no way to make an app that takes control over the vendor app like the DJI app.
