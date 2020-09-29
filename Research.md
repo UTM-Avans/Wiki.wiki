@@ -1,6 +1,16 @@
 # DJI SDK
 
 ## DJI Onboard SDK
+### Functionalities
+* Flight actions
+* Advanced flight control
+* Aircraft data
+* Obstacle avoidance
+* Camera control
+* Live video feed
+* Real time disparity map
+* Pre-defined missions
+* Mobile SDK communication 
 
 ### Supported hardware
 * DJI M300 RTK
