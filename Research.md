@@ -4,6 +4,7 @@
 This SDK allows you to directly communicate with the flight controller of the drone. The functionalities of this SDK are described below. Unfortunately, the Onboard SDK can only be used for enterprise-level drones of DJI. A full list of supported drones is also described below.
 
 ### Functionalities
+Below are the functionalities that the Onboard SDK gives.
 * Flight actions
 * Advanced flight control
 * Aircraft data
@@ -14,7 +15,8 @@ This SDK allows you to directly communicate with the flight controller of the dr
 * Pre-defined missions
 * Mobile SDK communication 
 
-### Supported hardware
+### Supported Products
+These are the supported products of the Onboard SDK. All of these are enterprise-level drones of DJI.
 * DJI M300 RTK
 * DJI M210 V2
 * DJI M210 RTK V2
@@ -39,6 +41,7 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 
 ### DJI Mobile SDK
 #### Functionalities
+Below are the functionalities that the Mobile SDK gives.
 * Flight Controller
 * Camera
 * Gimbal
@@ -48,6 +51,7 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 * Missions
 
 #### Supported Products
+These are the supported products of the DJI Mobile, unlike the other SDK's this SDK support also most of the consumer drones.
 * DJI M300 RTK
 * DJI MAVIC MINI
 * DJI MAVIC 2 ENTERPRISE DUAL
@@ -78,6 +82,7 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 
 ### DJI Windows SDK
 #### Functionalities
+The Windows SDK has almost the same functionalties as the Mobile SDK.
 * High and low level flight control
 * Aircraft state through telemetry and sensor data
 * Obstacle avoidance (on supported products)
@@ -85,7 +90,8 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 * Live video feed of what the camera sees
 * State information and control of Battery and Remote Controller
 
-#### Supported hardware
+#### Supported Products
+Below are the supported drones, it's only a very limited supported consumer drones.
 * DJI MAVIC 2 ENTERPRISE DUAL
 * DJI MAVIC 2 ENTERPRISE
 * DJI MAVIC 2 SERIES
