@@ -1,5 +1,3 @@
-# Research
-
 # DJI Onboard SDK
 
 ## Supported hardware
