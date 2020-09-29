@@ -34,7 +34,7 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 * Smart Battery
 * Missions
 
-### Functionalities Windiows SDK
+### Functionalities Windows SDK
 ### DJI Level 1
 * Open to everyone
 * Use the DJI Camera
