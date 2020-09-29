@@ -1,6 +1,8 @@
 # DJI SDK
 
 ## DJI Onboard SDK
+This SDK allows you to directly communicate with the flight controller of the drone. The functionalities of this SDK are described below. Unfortunately, the Onboard SDK can only be used for enterprise-level drones of DJI. A full list of supported drones is also described below.
+
 ### Functionalities
 * Flight actions
 * Advanced flight control
