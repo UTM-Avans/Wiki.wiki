@@ -24,7 +24,6 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 * Tell drone where and when to fly
 * Camera control
 * Image control
-* 
 
 ### DJI App SDK
 * DJI M300 RTK
