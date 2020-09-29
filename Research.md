@@ -45,7 +45,12 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 * Missions
 
 ### Functionalities Windows SDK
-
+* High and low level flight control
+* Aircraft state through telemetry and sensor data
+* Obstacle avoidance (on supported products)
+* Camera and gimbal control to get the shot you want
+* Live video feed of what the camera sees
+* State information and control of Battery and Remote Controller
 
 ### DJI App SDK
 * DJI M300 RTK
