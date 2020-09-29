@@ -40,6 +40,8 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 * Image control
 
 ### DJI Mobile SDK
+The Mobile SDK allows you to control a drone from your phone. This SDK can only be used when directly connected to the drone.
+
 #### Functionalities
 Below are the functionalities that the Mobile SDK gives.
 * Flight Controller
@@ -81,6 +83,8 @@ These are the supported products of the DJI Mobile, unlike the other SDK's this 
 * DJI SPARK
 
 ### DJI Windows SDK
+The Windows SDK allows you to do most of the things the Mobile SDK also allows you to do. And just like the Mobile SDK. This SDK can only be used when directly connected to the drone.
+
 #### Functionalities
 The Windows SDK has almost the same functionalties as the Mobile SDK.
 * High and low level flight control
