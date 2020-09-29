@@ -35,7 +35,8 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 * Camera control
 * Image control
 
-### Functionalities Mobile SDK
+### DJI Mobile SDK
+#### Functionalities
 * Flight Controller
 * Camera
 * Gimbal
@@ -44,15 +45,7 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 * Smart Battery
 * Missions
 
-### Functionalities Windows SDK
-* High and low level flight control
-* Aircraft state through telemetry and sensor data
-* Obstacle avoidance (on supported products)
-* Camera and gimbal control to get the shot you want
-* Live video feed of what the camera sees
-* State information and control of Battery and Remote Controller
-
-### DJI App SDK
+#### Supported Products
 * DJI M300 RTK
 * DJI MAVIC MINI
 * DJI MAVIC 2 ENTERPRISE DUAL
@@ -82,10 +75,17 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 * DJI SPARK
 
 ### DJI Windows SDK
+#### Functionalities
+* High and low level flight control
+* Aircraft state through telemetry and sensor data
+* Obstacle avoidance (on supported products)
+* Camera and gimbal control to get the shot you want
+* Live video feed of what the camera sees
+* State information and control of Battery and Remote Controller
+
+#### Supported hardware
 * DJI MAVIC 2 ENTERPRISE DUAL
 * DJI MAVIC 2 ENTERPRISE
 * DJI MAVIC 2 SERIES
 * DJI MAVIC AIR
 * DJI PHANTOM 4 PRO V2
-
-
