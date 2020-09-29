@@ -22,8 +22,19 @@
 * DJI Manifold 2
 * DJI A3/N3 Flight controller
 
-## DJI Windows/App SDK
+## DJI Windows/Mobile SDK
 There are two levels in this SDK (1 and 2). Level 1 has more restrictions then level 2, to get to level 2 you have to be partner with DJI.
+
+### Functionalities Mobile SDK
+* Flight Controller
+* Camera
+* Gimbal
+* AirLink
+* Remote Controller
+* Smart Battery
+* Missions
+
+### Functionalities Windiows SDK
 ### DJI Level 1
 * Open to everyone
 * Use the DJI Camera
