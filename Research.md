@@ -24,6 +24,16 @@
 
 ## DJI Windows/Mobile SDK
 There are two levels in this SDK (1 and 2). Level 1 has more restrictions then level 2, to get to level 2 you have to be partner with DJI.
+### DJI Level 1
+* Open to everyone
+* Use the DJI Camera
+* Harvest full GPS and Telemetry of the DJI Drone
+
+### DJI Level 2
+* Nearly full access to DJI drone
+* Tell drone where and when to fly
+* Camera control
+* Image control
 
 ### Functionalities Mobile SDK
 * Flight Controller
@@ -35,16 +45,7 @@ There are two levels in this SDK (1 and 2). Level 1 has more restrictions then l
 * Missions
 
 ### Functionalities Windows SDK
-### DJI Level 1
-* Open to everyone
-* Use the DJI Camera
-* Harvest full GPS and Telemetry of the DJI Drone
 
-### DJI Level 2
-* Nearly full access to DJI drone
-* Tell drone where and when to fly
-* Camera control
-* Image control
 
 ### DJI App SDK
 * DJI M300 RTK
