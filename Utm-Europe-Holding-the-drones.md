@@ -5,8 +5,14 @@ In the world of aviation, all the planes can be tracked and followed using GPS a
 The scope of this project is to make a proof of concept to see the possibilities of drones passing their location on to the backend. When this location isn’t sufficient the possibility to let them return from their original point or steering them in the right direction.
 
 # Problem description
+## Main research question
+How can we collect DJI drone telemetry and steer the drone accordingly to the safety norms provided by UTM-Europe?
 
-
+## Sub research questions
+- How and to what extent can you collect telemetry data and control DJI drones?
+- How can telemetry data of a drone be stored securely and safely being accessed?
+- When collecting telemetry data and controlling the drone, what is the best way of connecting with the drone?
+- When the wifi or cellular connection is cut off, what is the course of action until the connection is restored?
 
 ## Table of contents
 - 1 Projectinfo
