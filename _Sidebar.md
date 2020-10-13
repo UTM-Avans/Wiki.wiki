@@ -1,15 +1,21 @@
 ## Table of contents
 - 1 Projectinfo
-    - [1.1 Approach](./Approach)
-    - [1.2 Project Monitoring and Control](./Project-Monitoring-and-Control)
-    - [1.3 Risks](./Risks)
-- 2 Findings
-    - 2.1 Summary 
-    - [2.2 Research](./Research)
-    - 2.3 Concepts
+    - 1.1 Summary 
+    - [1.2 project](./Home)
+    - [1.3 Approach](./Approach)
+    - [1.4 Project Monitoring and Control](./Project-Monitoring-and-Control)
+    - [1.5 Risks](./Risks)
+- 2 Research
+    - [2.1 DJI compatibility](./Research)
+    - 2.2 Concepts
         - [2.3.1 Concept 1: App](./Concept-%231:-App)
         - [2.3.2 Concept 2: Middleman](./Concept-%232:-Middleman-(Remote-ID))
         - [2.3.3 Concept 3: Framework](./Concept-%233:-Framework)
+- 4 Design
+    - 4.1 Overall
+    - 4.2 Frontend
+    - 4.3 Backend
+    - 4.4 Raspberry pi
 - 3 Conclusion & recommendations
     - 3.1 Conclusion
     - 3.2 Recommendations
