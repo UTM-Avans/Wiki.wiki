@@ -11,11 +11,11 @@
         - [2.3.1 Concept 1: App](./Concept-%231:-App)
         - [2.3.2 Concept 2: Middleman](./Concept-%232:-Middleman-(Remote-ID))
         - [2.3.3 Concept 3: Framework](./Concept-%233:-Framework)
-- 4 Design
+- 3 Design
     - 4.1 Overall
     - [4.2 Frontend](./Frontend)
     - 4.3 Backend
     - 4.4 Raspberry pi
-- 3 Conclusion & recommendations
+- 4 Conclusion & recommendations
     - 3.1 Conclusion
     - 3.2 Recommendations
