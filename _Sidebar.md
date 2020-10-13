@@ -13,7 +13,7 @@
         - [2.3.3 Concept 3: Framework](./Concept-%233:-Framework)
 - 4 Design
     - 4.1 Overall
-    - 4.2 Frontend
+    - [4.2 Frontend](./Frontend)
     - 4.3 Backend
     - 4.4 Raspberry pi
 - 3 Conclusion & recommendations
