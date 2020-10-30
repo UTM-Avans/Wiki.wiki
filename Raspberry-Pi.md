@@ -25,6 +25,6 @@ The LinageOS image is pre-built and can also be flashed using balenaEtcher.
 The idea is to have a simple Android app that serves as a simple proxy between the drone and the UTM-Backend. The app will be simple and will most likely only contain simple controls to connect with a drone. Everything else will be controlled by the main app and backend.
 
 ### Concept
-The concept of the app can be seen below
-![concept](https://github.com/UTM-Avans/Wiki/raw/master/img/raspberry-pi-app-concept.png)
+The concept of the app can be seen below\
+![concept](https://github.com/UTM-Avans/Wiki/raw/master/img/raspberry-pi-app-concept.png)\
 The concept might seem rather simple, however, the app is almost fully autonomous, the only thing an end-user will have to do is press the connect button. After this, the app will connect to the backend from where the backend will take over.
