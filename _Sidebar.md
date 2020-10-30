@@ -1,10 +1,10 @@
 ## Table of contents
 - 1 Projectinfo
     - 1.1 Summary 
-    - [1.2 Project](./Home)
-    - [1.3 Approach](./Approach)
+    - [1.2 Project](./1.2-Project)
+    - [1.3 Approach](./1.3-Approach)
     - [1.4 Project Monitoring and Control](./Project-Monitoring-and-Control)
-    - [1.5 Risks](./Risks)
+    - [1.5 Risks](./1.5-Risks)
 - 2 Research
     - [2.1 DJI compatibility](./Research)
     - 2.2 Concepts
