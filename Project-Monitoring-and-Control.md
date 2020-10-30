@@ -32,4 +32,4 @@ The Documents that are created are on Google Drive. Google Drive is a cloud serv
 Git is used for version control. When the wrong code is pushed, Git can be used to de a revert, that ensures that the old code before the wrong push is the new code that still operates.
 
 # Organization
-organization structure
+![](https://lucid.app/publicSegments/view/4fba08f1-7ee4-4b30-b7c0-2b6a7b60a099/image.png)
