@@ -13,11 +13,11 @@
         - [2.3.3 Concept 3: Framework](./2.3.3-Concept-3:-Framework)
         - [2.3.4 Concept 4: Final](./2.3.4-final-concept)
 - 3 Design
-    - [3.1 Overall](./4.1-Overall-Design)
-    - [3.2 Frontend](./Frontend)
-    - [3.3 Backend](./Backend-Design)
-    - [3.4 Android app](./Android-app)
-    - [3.5 Raspberry Pi](./Raspberry-Pi)
+    - [3.1 Overall](./3.1-Overall)
+    - [3.2 Frontend](./3.2-Frontend)
+    - [3.3 Backend](./3.3-Backend)
+    - [3.4 Android app](./3.4-Android-app)
+    - [3.5 Raspberry Pi](./3.5-Raspberry-Pi)
 - 4 Conclusion & recommendations
     - 4.1 Conclusion
     - 4.2 Recommendations
