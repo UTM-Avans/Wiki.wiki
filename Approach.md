@@ -16,7 +16,7 @@ In the design phase, design choices are made with the requirements and wishes. S
 
 The project will become visible in the realization phase. This phase is intended for the construction of the project result. At the end of the realization phase, the result must be checked against the requirements and wishes of the analysis phase. When all requirements and wishes have been met, this phase is finished. 
 
-The project will be completed in the test phase. The design will be rigorously tested in various areas. When errors are found, these will be adjusted, and only after a successful test, we speak of a successful design.
+The project will be completed in the test phase. The design will be tested in various areas. When errors are found, these will be adjusted, and only after a successful test, we speak of a successful design.
 
 
 
