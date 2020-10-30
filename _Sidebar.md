@@ -1,7 +1,7 @@
 ## Table of contents
 - 1 Projectinfo
     - 1.1 Summary 
-    - [1.2 project](./Home)
+    - [1.2 Project](./Home)
     - [1.3 Approach](./Approach)
     - [1.4 Project Monitoring and Control](./Project-Monitoring-and-Control)
     - [1.5 Risks](./Risks)
