@@ -1,5 +1,5 @@
-# Overview
-
+# Technical
+The backend is built in Java with the Spring Boot framework. This is a popular production-grade application. The backend application connects with all the parts of the system(app, frontend, Raspberry Pi). The Spring Boot version is 2.3.
 
 # Class diagram
 ![Backend overview](https://github.com/UTM-Avans/Wiki/blob/master/img/Backend%20classes%20overview.png)
