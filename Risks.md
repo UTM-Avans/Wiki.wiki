@@ -1,6 +1,6 @@
 
 
-| ID | Risk description                               | Likelihood  | Severity    | Owner         | action  |
+| ID | Risk description                               | Likelihood  | Severity    | Owner         | Action  |
 | ---| ---------------------------------------------- | ----------- | ----------- | --------------|---------|
 | 1  | Corona lockdown                                | 90%         | Medium      |  Paul         | Making sure the test setup is at home so we can do it without Avans.        |
 | 2  | A student becomes sick                         | 60%         | Low         |  Max          | Making an overview of the work the student would make and distribute it to the other team members.         |
