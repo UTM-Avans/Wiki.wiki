@@ -16,7 +16,7 @@
     - [3.2 Frontend](./Frontend)
     - [3.3 Backend](./Backend-Design)
     - 3.4 Android app
-    - 3.5 Raspberry pi
+    - [3.5 Raspberry Pi](./Raspberry-Pi)
 - 4 Conclusion & recommendations
     - 4.1 Conclusion
     - 4.2 Recommendations
