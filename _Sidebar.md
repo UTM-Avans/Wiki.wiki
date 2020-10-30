@@ -13,7 +13,7 @@
         - [2.3.3 Concept 3: Framework](./Concept-%233:-Framework)
         - [2.3.4 Concept 4: Final](./2.3.4-final-concept)
 - 3 Design
-    - 3.1 Overall
+    - [3.1 Overall](./4.1-Overall-Design)
     - [3.2 Frontend](./Frontend)
     - [3.3 Backend](./Backend-Design)
     - [3.4 Android app](./Android-app)
