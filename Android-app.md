@@ -5,5 +5,5 @@
 When you open you will be greeted with the main screen. This shows all of the main components where you can control the drone and status of the drone itself. In the top right you can open the menu. In the menu you have several options
 * Login with your account
 * Create an account
-* Connect your drone
+* Connect to the box on your drone
 ![Main Screen](https://github.com/UTM-Avans/Wiki/blob/master/img/Main-01.jpg)
