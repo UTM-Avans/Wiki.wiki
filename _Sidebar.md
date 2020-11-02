@@ -7,12 +7,12 @@
     - [1.5 Risks](./1.5-Risks)
 - 2 Research
     - [2.1 DJI compatibility](./2.1-DJI-compatibility)
-    - [2.2 Concepts](./2.2-Concepts)
+    - [2.3 Concepts](./2.2-Concepts)
         - [2.3.1 Concept 1: App](./2.3.1-Concept-1:-App)
         - [2.3.2 Concept 2: Middleman](./2.3.2-Concept-2:-Middleman)
         - [2.3.3 Concept 3: Framework](./2.3.3-Concept-3:-Framework)
         - [2.3.4 Concept 4: Final](./2.3.4-Concept-4:-Final)
-- 3 Design
+- [3 Design](./3-Design)
     - [3.1 Overall](./3.1-Overall)
     - [3.2 Frontend](./3.2-Frontend)
     - [3.3 Backend](./3.3-Backend)
