@@ -7,8 +7,7 @@
     - [1.5 Risks](./1.5-Risks)
 - 2 Research
     - [2.1 DJI compatibility](./2.1-DJI-compatibility)
-    - 2.2 Research Questions
-        - [2.2.1 Telemetry data](./2.2.1--Telemetry-data)
+    - [2.2 Research Questions](./2.2-Research-Question)
     - [2.3 Concepts](./2.3-Concepts)
         - [2.3.1 Concept 1: App](./2.3.1-Concept-1:-App)
         - [2.3.2 Concept 2: Middleman](./2.3.2-Concept-2:-Middleman)
