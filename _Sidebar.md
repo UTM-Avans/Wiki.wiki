@@ -20,4 +20,4 @@
     - [3.3 Backend](./3.3-Backend)
     - [3.4 Android app](./3.4-Android-app)
     - [3.5 Raspberry Pi](./3.5-Raspberry-Pi)
-- 4 Conclusion
+- [4 Conclusion](./4-Conclusion)
