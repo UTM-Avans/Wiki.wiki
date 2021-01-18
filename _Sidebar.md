@@ -1,6 +1,6 @@
 ## Table of contents
 - 1 Projectinfo
-    - [1.1 Project](./1.2-Project)
+    - [1.1 Project](./1.1-Project)
     - [1.2 Approach](./1.3-Approach)
     - [1.3 Project Monitoring and Control](./1.4-Project-Monitoring-and-Control)
     - [1.4 Risks](./1.5-Risks)
